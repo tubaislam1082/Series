@@ -2,13 +2,13 @@
 int main()
 {
   int a=0,b=1,c,i,n;
-  prntf("enter number of terms");
+  printf("enter number of terms");
   scanf("%d",&n);
   for(i=1;i<=n;i++)
   {
       c=a+b;
       a=b;
       b=c;
-      printf("%d",a)
+      printf("%d",a);
   }
 }
